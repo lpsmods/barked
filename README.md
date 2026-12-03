@@ -9,18 +9,10 @@ Get a bark item when you strip logs, wood, stem, or hyphae blocks.
 
 ## Mod Data
 
-| Key       | Value    |
-| --------- | -------- |
-| namespace | `barked` |
-| slug      | `barked` |
-
-## Loaders
-
-- Bedrock
-- Data Pack
-<!-- - Fabric
-- Forge
-- NeoForge -->
+| Key       | Value         |
+| --------- |---------------|
+| namespace | `lpsm_barked` |
+| slug      | `barked`      |
 
 ## LINKS
 
