@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "barked:item/crimson_stipe"
+        "layer0": "lpsm_barked:item/cherry_bark"
     }
 }

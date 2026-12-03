@@ -7,7 +7,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "barked:acacia_bark"
+          "name": "lpsm_barked:acacia_bark"
         }
       ],
       "functions": [

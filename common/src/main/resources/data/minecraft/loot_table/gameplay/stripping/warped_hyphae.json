@@ -7,7 +7,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "barked:warped_stipe"
+                    "name": "lpsm_barked:warped_stipe"
                 }
             ],
             "functions": [

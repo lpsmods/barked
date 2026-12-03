@@ -7,7 +7,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "barked:bamboo_sheath"
+          "name": "lpsm_barked:bamboo_sheath"
         }
       ],
       "functions": [

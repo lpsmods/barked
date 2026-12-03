@@ -7,7 +7,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "barked:cherry_bark"
+                    "name": "lpsm_barked:cherry_bark"
                 }
             ],
             "functions": [

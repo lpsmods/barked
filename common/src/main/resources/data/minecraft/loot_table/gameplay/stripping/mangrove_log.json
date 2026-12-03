@@ -7,7 +7,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "barked:mangrove_bark"
+                    "name": "lpsm_barked:mangrove_bark"
                 }
             ],
             "functions": [

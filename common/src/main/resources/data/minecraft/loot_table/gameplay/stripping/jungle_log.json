@@ -7,7 +7,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "barked:jungle_bark"
+                    "name": "lpsm_barked:jungle_bark"
                 }
             ],
             "functions": [

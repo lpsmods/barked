@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "barked:item/bamboo_sheath"
+        "layer0": "lpsm_barked:item/bamboo_sheath"
     }
 }

@@ -7,7 +7,7 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "barked:crimson_stipe"
+                    "name": "lpsm_barked:crimson_stipe"
                 }
             ],
             "functions": [

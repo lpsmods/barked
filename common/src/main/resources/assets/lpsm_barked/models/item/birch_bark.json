@@ -1,6 +1,6 @@
 {
     "parent": "item/generated",
     "textures": {
-        "layer0": "barked:item/warped_stipe"
+        "layer0": "lpsm_barked:item/birch_bark"
     }
 }
