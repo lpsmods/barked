@@ -24,7 +24,7 @@
       "uuid": "59ce3347-8088-4362-914a-0d5d20a5ec3f",
       "version": [2, 0, 0],
       "language": "javascript",
-      "entry": "scripts/lpsm/barked/main.js"
+      "entry": "scripts/lpsm_barked/main.js"
     }
   ],
   "dependencies": [
